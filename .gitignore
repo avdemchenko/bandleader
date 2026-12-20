@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+*.egg-info/
+/target/
+
+# Local workspace notes, machine-specific settings and secrets
+/HANDOFF.md
+/.bandleader.toml
+.env
+.env.*
+!.env.example
+.DS_Store
