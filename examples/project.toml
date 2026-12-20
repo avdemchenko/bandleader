@@ -1,0 +1,19 @@
+# Copy the useful sections to .bandleader.toml in a Rust project with Cargo.lock.
+# Omitted fields inherit global settings and then the built-in defaults.
+[planner]
+provider = "codex"
+model = "gpt-6.3-astra"
+effort = "high"
+
+[checks]
+setup = []
+tests = ["cargo fmt --all -- --check", "cargo test --locked"]
+
+[run]
+fixes = 2
+timeout = 1800
+interview = false
+audit = false
+
+[skills]
+exclude = ["customer-data/**", "dumps/**"]

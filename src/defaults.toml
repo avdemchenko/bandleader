@@ -1,0 +1,34 @@
+[planner]
+provider = "codex"
+model = "gpt-6.3-astra"
+effort = "high"
+skills = []
+
+[developer]
+provider = "antigravity"
+model = "gemini-helium-xhigh"
+effort = "xhigh"
+skills = []
+
+[reviewer]
+provider = "claude"
+model = "claude-opus-5-5"
+effort = "high"
+skills = []
+
+[checks]
+setup = []
+tests = []
+
+[run]
+fixes = 2
+timeout = 1800
+interview = false
+audit = false
+
+[skills]
+directories = []
+interview = []
+audit = []
+exclude = []
+rules = []

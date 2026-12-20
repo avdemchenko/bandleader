@@ -1,0 +1,17 @@
+{
+  "reposDir": "repos",
+  "repositories": [
+    {
+      "alias": "api",
+      "name": "reports-api",
+      "path": "repos/reports-api",
+      "verifyCommands": ["git diff --check"]
+    },
+    {
+      "alias": "web",
+      "name": "reports-web",
+      "path": "repos/reports-web",
+      "verifyCommands": ["git diff --check"]
+    }
+  ]
+}
